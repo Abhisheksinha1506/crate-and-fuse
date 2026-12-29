@@ -8,6 +8,9 @@ Drop bombs, chain blasts, collect eight bonuses and clear five worlds of grid-ba
 
 **Play it:** https://crate-and-fuse.vercel.app
 
+
+![crate-and-fuse Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Faithful bonus set** — all eight readme bonuses:
